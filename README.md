@@ -18,8 +18,6 @@ security, and honest evaluation.
 | **[Football Match Prediction](https://github.com/miladse1/football-match-prediction)** | End-to-end ML pipeline for Europe's top five leagues: Airflow orchestration, PySpark leakage-safe features, PostgreSQL, walk-forward model selection, and an untouched holdout season. Includes a Databricks version of the data pipeline (Delta Lake, Unity Catalog) and a benchmarked AWS Lambda inference API. Python, scikit-learn, XGBoost. |
 | **[BudgetFlow](https://github.com/miladse1/smart-budget-app)** | Mobile-first budgeting app with Plaid bank sync (Sandbox), encrypted bank tokens, and single-owner sign-in. React, TypeScript, FastAPI, PostgreSQL. |
 
-**Also built** (source not public): a booking platform for a local hairstylist that replaced phone scheduling, with real-time availability and server-side double-booking prevention (React, Node.js, Firebase); and a QR-based store wayfinding API that routes shoppers to products with A* search over a store graph (Flask, PostgreSQL).
-
 #### Tools I use
 
 **Languages:** Python, TypeScript, SQL, Java<br>
